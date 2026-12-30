@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Straight Sets: record volleyball with the live score on the video</title>
+<meta name="description" content="Straight Sets turns your iPhone into a volleyball camera with the live score on the video. Coming soon to iPhone.">
+<meta name="theme-color" content="#14243A">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://straightsets.github.io/">
+<meta property="og:title" content="Straight Sets: catch every rally">
+<meta property="og:description" content="Record or stream volleyball with the live score on the video. Coming soon to iPhone.">
+<meta property="og:image" content="https://straightsets.github.io/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A volleyball court with a score bar: Lakeside 14U 24, Harbor Volley 22, set 2, match point.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="fonts/inter-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <p class="brand"><img src="img/icon.png" width="36" height="36" alt="">Straight Sets</p>
+  <div class="lead">
+    <h1>Catch every rally.</h1>
+    <div>
+      <p>Straight Sets turns your iPhone into a volleyball camera with the live score on the video.</p>
+      <p class="soon">Coming soon to iPhone</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="show" aria-label="Try the score bar">
+    <div class="video" id="video">
+      <img class="court" src="img/court.svg" width="1920" height="1080" alt="An empty volleyball court in a gym, seen from behind the end line">
+      <div class="table" id="table" hidden>
+        <p id="tabletitle"></p>
+        <table><thead><tr><th scope="col"><span class="sr">Team</span></th><th scope="col">Set 1</th><th scope="col">Set 2</th><th scope="col" id="th3">Set 3</th><th scope="col">Sets</th></tr></thead><tbody id="rows"></tbody></table>
+        <button id="next" type="button"></button>
+      </div>
+      <div class="bar" id="bar">
+        <button type="button" class="team" data-team="0" style="--team:#2D9CDB"><span class="who"><b>Lakeside<span class="long"> 14U</span></b><small>Sets <span data-sets>1</span></small></span><i class="serve"></i><span class="pts" data-points>23</span></button>
+        <button type="button" class="team" data-team="1" style="--team:#E63946"><span class="who"><b>Harbor<span class="long"> Volley</span></b><small>Sets <span data-sets>0</span></small></span><i class="serve"></i><span class="pts" data-points>22</span></button>
+        <p class="state"><b id="set">Set 2</b><small id="call"></small></p>
+      </div>
+    </div>
+    <p class="hint">Go on, tap a team. In the app, that’s all it takes to keep score, and the video shows it right away.</p>
+    <p class="sr" id="say" aria-live="polite"></p>
+  </section>
+
+  <section class="screens">
+    <article>
+      <h2>Let someone else keep&nbsp;score</h2>
+      <p>A second iPhone or iPad becomes the scoreboard, over WiFi or Bluetooth. You just film.</p>
+      <div class="phone"><img src="img/scorer.webp" width="603" height="1311" loading="lazy" alt="The scorer screen: Lakeside 14U 23, Harbor Volley 22, with buttons to name a saved play as kill, ace, block, dig, assist or rally"></div>
+    </article>
+    <article>
+      <h2>Keep the great plays</h2>
+      <p>Tap once after a great rally. Later, trim it, share it, or join your favorites into one reel.</p>
+      <div class="phone"><img src="img/match.webp" width="603" height="1311" loading="lazy" alt="A finished match: the video, the score of each set, and five saved plays with their labels"></div>
+    </article>
+    <article>
+      <h2>See how each set went</h2>
+      <p>The comeback in the first, the run that lost the second. Every point is there afterwards.</p>
+      <div class="phone"><img src="img/story.webp" width="603" height="1311" loading="lazy" alt="A chart of each set, point by point, with a line such as: Lakeside 14U came back from 12 to 18"></div>
+    </article>
+  </section>
+
+  <section class="more">
+    <h2>One phone, the whole match&nbsp;day</h2>
+    <dl>
+      <div><dt>Go live on YouTube</dt><dd>Stream to your own channel. It’s private until you choose otherwise, and your phone can keep a copy.</dd></div>
+      <div><dt>Watch that again</dt><dd>Replay the last 15 seconds, also in slow motion, while the recording goes on.</dd></div>
+      <div><dt>Keep the season together</dt><dd>Tournaments, results and stats for your team, including matches you didn’t film.</dd></div>
+      <div><dt>Practice on your own</dt><dd>It counts down, films your serve and plays it back in slow motion. Hands free.</dd></div>
+    </dl>
+  </section>
+
+  <section class="yours">
+    <div>
+      <h2>Your videos stay yours.</h2>
+      <p>You film kids, so privacy comes first.</p>
+      <ul>
+        <li>No Straight Sets account, no ads and no tracking.</li>
+        <li>Videos stay on your phone unless you share or stream them.</li>
+        <li>Player names are off until you turn them on, and never go in a video or anything you share.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><b>Straight Sets</b> is coming soon to iPhone.</p>
+  <p>The teams on this page are made up. YouTube is a trademark of Google LLC.</p>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
