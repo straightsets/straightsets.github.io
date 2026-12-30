@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Straight Sets: record volleyball with the live score on the video</title>
 <meta name="description" content="Straight Sets turns your iPhone into a volleyball camera with the live score on the video. Coming soon to iPhone.">
-<meta name="theme-color" content="#14243A">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4F7FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11151B" media="(prefers-color-scheme: dark)">
+<script>try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) { /* follows the device */ }</script>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://straightsets.github.io/">
 <meta property="og:title" content="Straight Sets: catch every rally">
@@ -21,19 +24,28 @@
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header class="top">
-  <p class="brand"><img src="img/icon.png" width="36" height="36" alt="">Straight Sets</p>
-  <div class="lead">
-    <h1>Catch every rally.</h1>
-    <div>
-      <p>Straight Sets turns your iPhone into a volleyball camera with the live score on the video.</p>
-      <p class="soon">Coming soon to iPhone</p>
-    </div>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="nav">
+  <div class="wide">
+    <a class="brand" href="#top"><img src="img/icon.png" width="34" height="34" alt="">Straight Sets</a>
+    <nav aria-label="On this page"><a href="#features">Features</a><a href="#more">Match day</a><a href="#privacy">Privacy</a></nav>
+    <fieldset class="look" id="look" hidden>
+      <legend class="sr">Colors of this page</legend>
+      <label title="Same as your device"><input type="radio" name="look" value="system" checked><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.500" width="18" height="12" rx="2"/><path d="M8.500 20h7M12 16.500V20"/></svg><span class="sr">Same as your device</span></label>
+      <label title="Light"><input type="radio" name="look" value="light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2.200M12 19.300v2.200M2.500 12h2.200M19.300 12h2.200M5.300 5.300l1.550 1.550M17.150 17.150l1.550 1.550M18.700 5.300l-1.550 1.550M6.850 17.150L5.300 18.700"/></svg><span class="sr">Light</span></label>
+      <label title="Dark"><input type="radio" name="look" value="dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.200A8.300 8.300 0 0 1 9.800 4a8.300 8.300 0 1 0 10.200 10.200z"/></svg><span class="sr">Dark</span></label>
+    </fieldset>
   </div>
 </header>
 
-<main>
-  <section class="show" aria-label="Try the score bar">
+<main id="main">
+  <section class="hero wide" id="top">
+    <h1>Catch every rally.</h1>
+    <p class="lead">Straight Sets turns your iPhone into a volleyball camera with the live score on the video.</p>
+    <p class="soon">Coming soon to iPhone</p>
+  </section>
+
+  <section class="show wide" aria-label="Try the score bar">
     <div class="video" id="video">
       <img class="court" src="img/court.svg" width="1920" height="1080" alt="An empty volleyball court in a gym, seen from behind the end line">
       <div class="table" id="table" hidden>
@@ -51,7 +63,7 @@
     <p class="sr" id="say" aria-live="polite"></p>
   </section>
 
-  <section class="screens">
+  <section class="screens wide" id="features">
     <article>
       <h2>Let someone else keep&nbsp;score</h2>
       <p>A second iPhone or iPad becomes the scoreboard, over WiFi or Bluetooth. You just film.</p>
@@ -60,16 +72,16 @@
     <article>
       <h2>Keep the great plays</h2>
       <p>Tap once after a great rally. Later, trim it, share it, or join your favorites into one reel.</p>
-      <div class="phone"><img src="img/match.webp" width="603" height="1311" loading="lazy" alt="A finished match: the video, the score of each set, and five saved plays with their labels"></div>
+      <div class="phone"><img class="day" src="img/match.webp" width="603" height="1311" loading="lazy" alt="A finished match: the video, the score of each set, and five saved plays with their labels"><img class="night" src="img/match-dark.webp" width="603" height="1311" loading="lazy" alt="A finished match: the video, the score of each set, and five saved plays with their labels"></div>
     </article>
     <article>
       <h2>See how each set went</h2>
       <p>The comeback in the first, the run that lost the second. Every point is there afterwards.</p>
-      <div class="phone"><img src="img/story.webp" width="603" height="1311" loading="lazy" alt="A chart of each set, point by point, with a line such as: Lakeside 14U came back from 12 to 18"></div>
+      <div class="phone"><img class="day" src="img/story.webp" width="603" height="1311" loading="lazy" alt="A chart of each set, point by point, with a line such as: Lakeside 14U came back from 12 to 18"><img class="night" src="img/story-dark.webp" width="603" height="1311" loading="lazy" alt="A chart of each set, point by point, with a line such as: Lakeside 14U came back from 12 to 18"></div>
     </article>
   </section>
 
-  <section class="more">
+  <section class="split wide" id="more">
     <h2>One phone, the whole match&nbsp;day</h2>
     <dl>
       <div><dt>Go live on YouTube</dt><dd>Stream to your own channel. It’s private until you choose otherwise, and your phone can keep a copy.</dd></div>
@@ -79,10 +91,9 @@
     </dl>
   </section>
 
-  <section class="yours">
-    <div>
-      <h2>Your videos stay yours.</h2>
-      <p>You film kids, so privacy comes first.</p>
+  <section class="yours" id="privacy">
+    <div class="split wide">
+      <div><h2>Your videos stay&nbsp;yours</h2><p>You film kids, so privacy comes first.</p></div>
       <ul>
         <li>No Straight Sets account, no ads and no tracking.</li>
         <li>Videos stay on your phone unless you share or stream them.</li>
@@ -93,8 +104,11 @@
 </main>
 
 <footer>
-  <p><b>Straight Sets</b> is coming soon to iPhone.</p>
-  <p>The teams on this page are made up. YouTube is a trademark of Google LLC.</p>
+  <div class="wide">
+    <p><b>Straight Sets</b> Catch every rally.</p>
+    <nav aria-label="Footer"><a href="#features">Features</a><a href="#more">Match day</a><a href="#privacy">Privacy</a><a href="https://github.com/straightsets">GitHub</a></nav>
+    <p class="small">The teams on this page are made up. YouTube is a trademark of Google LLC.</p>
+  </div>
 </footer>
 <script src="site.js"></script>
 </body>
