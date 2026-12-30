@@ -96,6 +96,18 @@ dd{margin-top:4px;color:var(--mut)}
 .yours ul{list-style:none;padding:0}
 .yours li{font-weight:600;font-size:18px}
 
+.link{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600;text-underline-offset:4px}
+
+.policy{padding-block:clamp(40px,6vw,72px) clamp(56px,8vw,96px)}
+.policy>*{max-width:42em}
+.policy h1{font-size:clamp(36px,5vw,54px)}
+.policy h2{font-size:23px;letter-spacing:-.02em;margin-top:44px}
+.policy p,.policy ul{margin-top:12px}
+.policy ul{padding-left:22px}
+.policy li{margin-top:6px}
+.policy .date{color:var(--mut)}
+.policy a{color:var(--accent);text-underline-offset:3px}
+
 footer{padding-block:36px 52px;font-size:15px;color:var(--mut)}
 footer .wide{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px}
 footer b{color:var(--ink);margin-right:6px}
