@@ -62,3 +62,11 @@ teams.forEach((t, n) => t.addEventListener('click', () => {
   $('say').textContent = `${names[0]} ${game.points[0]}, ${names[1]} ${game.points[1]}${call ? `, ${call}` : ''}`;
 }));
 draw();
+
+// The app video: a taller one on phones, and nothing is loaded until someone wants to see it.
+const film = $('film'), play = $('play');
+if (matchMedia('(max-width: 700px)').matches) { film.poster = 'video/app-tall.webp'; film.src = 'video/app-tall.mp4'; }
+film.controls = false;
+play.hidden = false;
+play.addEventListener('click', () => { film.controls = true; film.play(); film.focus(); });
+film.addEventListener('play', () => { play.hidden = true; });
