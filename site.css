@@ -87,6 +87,7 @@ tbody td:last-child{background:#fff;color:#17181A;border-radius:0 10px 10px 0;fo
 .screens article{display:grid;grid-template-rows:subgrid;grid-row:span 3;gap:0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 28px 32px}
 .screens h2{font-size:23px;letter-spacing:-.02em}
 .screens p{color:var(--mut);margin:10px 0 28px;font-size:16px}
+.screens.two{padding-top:24px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .phone{width:100%;max-width:272px;margin-inline:auto;border-radius:38px;padding:7px;background:var(--edge)}
 .phone img{border-radius:31px}
 .night{display:none}
@@ -125,7 +126,7 @@ footer nav{margin-left:auto;display:flex;flex-wrap:wrap}
 footer .small{flex-basis:100%;font-size:14px}
 
 @media (max-width:900px){
-  .screens{grid-template-columns:minmax(0,1fr)}
+  .screens,.screens.two{grid-template-columns:minmax(0,1fr)}
   .screens article{display:block}
   .split{grid-template-columns:minmax(0,1fr)}
 }
